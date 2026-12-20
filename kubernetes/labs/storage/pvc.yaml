@@ -1,0 +1,16 @@
+apiVersion: v1
+kind: PersistentVolumeClaim
+
+metadata:
+  name: storage-test-pvc
+  namespace: task-manager
+
+spec:
+  accessModes:
+    - ReadWriteOnce
+
+  storageClassName: task-manager-gp3
+
+  resources:
+    requests:
+      storage: 1Gi
